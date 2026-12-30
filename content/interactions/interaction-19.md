@@ -8,6 +8,7 @@ image: https://bargavkondapu.com/images/bk-interactions-square.jpg
 imagealt: Interactions of B
 imagecredits: © [Bargav Kondapu]
 draft: false
+aliases: ["/interactions/interactions-19/"]
 ---
 [comment]: # (Interactions with strangers )
 

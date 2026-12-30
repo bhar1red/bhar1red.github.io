@@ -8,6 +8,7 @@ image: https://res.cloudinary.com/dkjdeuwlv/image/upload/c_scale,w_auto,q_auto,f
 imagealt: Interactions of B
 imagecredits: © [Bargav Kondapu]
 draft: false
+aliases: ["/interactions/interaction-with-stranger-11/"]
 ---
 [comment]: # (Interactions with strangers )
 ![Fast car](https://res.cloudinary.com/dkjdeuwlv/image/upload/c_scale,w_auto,q_auto,f_auto/v1541982407/bargavkondapu.com/posts/sketch-1508204120499.jpg)

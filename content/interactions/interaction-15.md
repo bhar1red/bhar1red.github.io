@@ -8,6 +8,7 @@ imagealt: Interactions of B
 imagecredits: © [Bargav Kondapu]
 description:
 draft: false
+aliases: ["/interactions/interaction-with-stranger-15/"]
 ---
 [comment]: # (Interactions with strangers )
 

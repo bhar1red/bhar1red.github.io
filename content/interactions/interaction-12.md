@@ -8,6 +8,7 @@ imagealt: Sketch of a lady driving
 imagecredits: © bargavkondapu
 description:
 draft: false
+aliases: ["/interactions/interaction-with-stranger-12/"]
 ---
 [comment]: # (Interactions with strangers )
 

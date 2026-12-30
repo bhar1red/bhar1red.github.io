@@ -8,6 +8,7 @@ imagealt: Mastering a Skill
 imagecredits: © bargavkondapu
 description:
 draft: false
+aliases: ["/interactions/interaction-with-stranger-9/"]
 ---
 [comment]: # (Interactions with strangers )
 

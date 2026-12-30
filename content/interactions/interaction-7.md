@@ -8,6 +8,7 @@ image: https://res.cloudinary.com/dkjdeuwlv/image/upload/c_scale,w_auto,q_auto,f
 imagealt: We all take risks
 imagecredits: © bargavkondapu
 draft: false
+aliases: ["/interactions/interaction-with-stranger-7/"]
 ---
 [comment]: # (Interactions with strangers )
 
