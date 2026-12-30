@@ -8,6 +8,7 @@ imagealt: Price is what we pay, value is what we get
 imagecredits: © bargavkondapu
 description:
 draft: false
+aliases: ["/interactions/interaction-with-stranger-16/"]
 ---
 [comment]: # (Interactions with strangers )
 
