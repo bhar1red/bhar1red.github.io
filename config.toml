@@ -20,6 +20,7 @@ unsafe = true
 
   author = "Bargav Kondapu"
   author_image="/images/bk-profile-sm.jpeg"
+  home_image = "/images/bk-home-2026.jpg"
 
   no_title_pages=["notes","interactions"]
 
