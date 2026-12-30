@@ -10,34 +10,35 @@ PygmentsStyle = "monokai"
 unsafe = true
 
 [params]
-  description = "Hi! I am Bargav. I develop websites and help organizations establish their digital presence. I like sharing knowledge and inspirations, and having deep conversations with people."
+  description = "Bargav Kondapu leads engineering teams that build web platforms and AI-powered search. Executive MBA candidate at Columbia Business School. Writing about technology, leadership and mythology."
+  home_title = "Bargav Kondapu | Engineering Manager, Web Platforms and AI"
+  intro_lead = "I lead teams that build web platforms at scale. I started as an engineer, and I still like staying close to the code."
+  intro_body = "Most recently, I led web platforms at United Way Worldwide. Before that, I spent almost five years at Fannie Mae. I am also a student again, doing my Executive MBA at Columbia Business School. This little corner of the internet is where I think out loud about technology, leadership, mythology, and conversations with strangers."
   site_image = "https://bargavkondapu.com/images/bargavkondapu-cover.jpg"
   default_image = "/images/laptop-journal.jpeg"
   default_image_alt = "Bargav Kondapu"
 
   author = "Bargav Kondapu"
-  author_description = "Hi! I am Bargav. I develop websites and help organizations establish their digital presence. I like sharing knowledge and inspirations, and having deep conversations with people."
   author_image="/images/bk-profile-sm.jpeg"
-  copyright = "© 2025 Bargav Kondapu"
 
   no_title_pages=["notes","interactions"]
 
   [[menu.main]]
     name = "About"
-    url = "/about"
+    url = "/about/"
     weight = 100
 
   [[menu.main]]
     name = "Notes"
-    url = "/notes"
+    url = "/notes/"
     weight = 99
 
   [[menu.main]]
     name = "Posts"
-    url = "/posts"
+    url = "/posts/"
     weight = 97
 
   [[menu.main]]
     name = "Projects"
-    url = "/projects"
+    url = "/projects/"
     weight = 96

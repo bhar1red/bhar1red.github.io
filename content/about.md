@@ -1,50 +1,86 @@
 ---
 title: "About"
 date: 2015-11-07T20:24:52-05:00
-keywords:
-description: Hi! I am Bargav. I develop websites and help organizations establish their digital presence. I like sharing knowledge and inspirations, and having deep conversations with people.
+keywords: engineering manager, technical lead, web platforms, AI, AWS, Columbia Business School
+description: Bargav Kondapu is an engineering manager with 14+ years in software, most recently at United Way Worldwide and Fannie Mae. Executive MBA candidate at Columbia Business School.
 type: page
 draft: false
 ---
 
 # About Me
 
-Hi! I am Bargav. I develop websites and help organizations establish their digital presence. I like sharing knowledge and inspirations, and having deep conversations with people.
+Hi! I am Bargav. I have been building software for more than 14 years, most of it for the web.
 
-[Interests](#interests) | [Philosophy](#philosophy) | [Technical](#technical) | [Contact](#contact)
+I started out deep in the code, as a full-stack developer. Over the years, the job grew into leading engineering teams, setting technical direction and roadmaps, and translating between the business and the engineers. I enjoy both sides of it, and I still like staying close to the code.
 
-![Bargav Kondapu](/images/bk-profile.jpg)
+I am also a student again. I am doing my Executive MBA at Columbia Business School, Class of 2028.
 
+[Work](#work) | [Experience](#experience) | [Outside work](#outside-work) | [Contact](#contact)
 
+![Bargav Kondapu smiling, hands open, on a covered footbridge](/images/bk-profile-1440.jpg)
 
-## Interests
-- Love jeeps and slow driving, exploring new places.
-- Interested in photography - capturing candid expressions and crucial moments.
-- Like mixing philosophy, mythology, movies, cartoons, technology and everyday life.
-- Always up for discussion over a beer!
+## Work
 
+Some of the things I am proud of.
 
-## Philosophy
+### Finding food during a shutdown
 
-I am heavily inspired from the works of Napoleon Hill, Charles Bukowski, Tony Robbins, Simon Sinek, Gary Vaynerchuk. My philosophy can be summarized in these 5 quotes.
+When the government shut down, people needed to know where to find food, and they needed it right away. My team at United Way Worldwide quickly put together 211.org/food, one national page that brings in data from more than 1,100 local United Ways. It helped over 200,000 people find food resources, and connected over 150,000 to their local United Way network.
 
-- 1 > 0 - Gary Vee
-- Invent yourself and then reinvent yourself - Charles Bukowski
-- People don’t buy WHAT you do, they buy WHY you do it. - Simon Sinek
-- Learn the almost forgotten art of asking questions and then listening to their answers - Napoleon Hill
-- It is literally true that you can succeed best and quickest by helping others to succeed. - Napoleon Hill
+### Search that shows its sources
 
-Though our philosophy keep updating everyday, it is reflected in my work and life. Most of my blog-posts share detailed description of things I believe in.
+What do you do with 23,000+ documents? We built an AI-powered search on top of them, with Amazon Bedrock and RAG. You ask a question the way you would ask a colleague, and the answer comes with its sources, so you can check it yourself.
 
-## Technical
-I build highly scalable and robust websites. My work focuses mostly on writing API's and developing custom modules for Drupal. I love learning about all the aspects involved with developing websites, good with frontend, configuring servers and writing build scripts as well.
+### Free tax filing
 
-[Click here](/files/BargavKondapu_Resume.pdf) for my resume
+MyFreeTaxes has facilitated more than $2.1B in refunds since it began, and saved people $318M in tax prep fees. Our part of that story is the Partner Portal, which we launched in under 8 weeks.
+
+### A smaller cloud bill
+
+I proposed that we move from EKS to ECS, and then led the move. Our AWS infrastructure costs went down by about 40%, and DevOps became a lot simpler for the team.
+
+### Can I afford this house?
+
+At Fannie Mae, I architected and developed public calculators that help answer that question, along with ones for closing costs, loan-to-value and flood insurance. I also led the rollout of AI-powered search across all 8 of our web platforms.
+
+## Experience
+
+### United Way Worldwide
+
+<p class="bk-role">Sr. Manager/Technical Lead, Web Platforms · Apr 2025 – Oct 2026</p>
+
+I managed 4 engineers, coordinated 3 vendor teams, and looked after 6 web products that serve more than 16.8M requests a year. I also led the team's move to AI-native development, and championed a design system shared by all our products.
+
+### Fannie Mae
+
+<p class="bk-role">Engineering Lead, MarTech and Web Platforms · Aug 2020 – Apr 2025</p>
+
+I led a team of 10 developers and 1 QA, across 8 public web products. Roadmaps, architecture, releases, site reliability and personalization were all on my plate.
+
+### Before that
+
+<p class="bk-role">2014 – 2020</p>
+
+I was a full-stack developer at Publicis Sapient, Veracode, Karsun Solutions, Sapient Government Services, the American Institute of Architects and UNC Charlotte.
+
+### Education
+
+- Executive MBA candidate, Columbia Business School, 2026 – 2028
+- M.S. Information Technology, University of North Carolina, Charlotte, 2014 – 2015
+- B.Tech Information Technology, GITAM University, Vizag, 2008 – 2012
+
+For everything else, here is [my resume (PDF)](/files/BargavKondapu_Resume.pdf).
+
+## Outside work
+
+I am a dad to a little girl who does the one thing we tell her not to, and then laughs about it.
+
+I love jeeps, slow driving and exploring new places. I take photos, mostly of people when they are not posing. I will happily mix philosophy, mythology, movies and cartoons into one conversation, and I am always up for one over a beer!
+
 ## Contact
-You can reach me at:
 
-Facebook: [bhar1red](https://www.facebook.com/bhar1red)
+LinkedIn is the best place to find me.
 
-LinkedIn: [bhar1red](https://www.linkedin.com/in/bhar1red)
-
-Github: [bhar1red](https://github.com/bhar1red)
+- LinkedIn: [bhar1red](https://www.linkedin.com/in/bhar1red)
+- GitHub: [bhar1red](https://github.com/bhar1red)
+- Facebook: [bhar1red](https://www.facebook.com/bhar1red)

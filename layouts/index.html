@@ -1,29 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
+{{ define "main" }}
+{{ $entries := where .Site.RegularPages "Type" "in" (slice "posts" "projects" "notes" "interactions") }}
+{{ $paginator := .Paginate $entries 8 }}
 
-{{ partial "head" . }}
+{{ if eq $paginator.PageNumber 1 }}
+  {{ partial "home-intro" . }}
+  <h2 id="latest">Latest</h2>
+{{ else }}
+  <h1>Latest</h1>
+  <p class="bk-meta">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</p>
+{{ end }}
 
-<body>
-  <link rel="manifest" href="/manifest.json">
-
-{{ partialCached "navigation" . }}
-
-{{ partial "header" . }}
-<div class="bk-maincontent">
-
-<main>
-  <div class="bk-list">
-      {{ partial "render-list" .}}
-      {{ partial "paginator" . }}
-  </div>
-</main>
+<div class="bk-list">
+  {{ range $paginator.Pages }}
+    {{ partial "preview" (dict "page" . "level" (cond (eq $paginator.PageNumber 1) 3 2)) }}
+  {{ end }}
+  {{ partial "paginator" . }}
 </div>
-
-{{ partialCached "footer" .}}
-
-{{ partial "scripts" .}}
-
-{{ partial "service-worker" .}}
-
-</body>
-</html>
+{{ end }}

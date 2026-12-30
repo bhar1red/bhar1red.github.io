@@ -2,14 +2,14 @@
   <div class="bk-cover-inner bk-cover-grid">
     <h1 class="bk-cover-title">{{ .Title }}</h1>
     <div class="bk-cover-left">
-      {{ if .Params.description }}
-        <p class="bk-cover-desc">{{ .Params.description }}</p>
+      {{ if .Description }}
+        <p class="bk-cover-desc">{{ .Description }}</p>
       {{ else }}
         <p class="bk-cover-desc">{{ .Summary | truncate 200 }}</p>
       {{ end }}
       {{ partial "list-tags" . }}
       <div class="bk-cover-meta">
-        <img class="bk-cover-author-img" src="{{ $.Site.Params.author_image }}" alt="{{ $.Site.Params.author }}">
+        <img class="bk-cover-author-img" src="{{ $.Site.Params.author_image }}" alt="">
         <div>
           <div class="bk-cover-author">
             <a href="/about">{{ $.Site.Params.author }}</a>

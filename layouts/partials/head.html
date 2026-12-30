@@ -1,18 +1,23 @@
-
+{{- $description := .Site.Params.description -}}
+{{- if not .IsHome -}}
+  {{- $description = .Description | default (.Summary | plainify | htmlUnescape | truncate 200) | default .Site.Params.description -}}
+{{- end -}}
+{{- $title := .Site.Params.home_title -}}
+{{- if not .IsHome -}}
+  {{- $title = printf "%s | %s" .Title .Site.Title -}}
+{{- end -}}
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="description" content="{{if .IsHome}} {{$.Site.Params.description}} {{ else }} {{ if .Params.description }} {{ .Params.description }} {{ else }} {{ .Summary }} {{ end }} {{ end }} "/>
-  <meta name="copyright" content="{{$.Site.Params.copyright}}"/>
-  <meta name="keywords" content="{{ .Params.keywords }}"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  {{ partial "social-tags" .}}
-  <title> {{ if .Title }} {{ .Title }} {{ end }} </title>
-  <!-- <link rel="stylesheet" href="/css/w3.css"> -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $description | strings.TrimSpace }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ partial "social-tags" (dict "page" . "description" $description) }}
   <link rel="stylesheet" href="/css/bkondapu.css">
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   </noscript>
   <link rel="manifest" href="/manifest.json">
-  <meta name="theme-color" content="#008b7d"/>
+  <meta name="theme-color" content="#00796b">
 </head>

@@ -1,13 +1,7 @@
 {{ define "main" }}
-
-<main>
-  <a href="{{ .Permalink }}"> <h2> {{.Page.Title}} </h2> </a>
-  <hr>
-
-  <div class="bk-list">
-      {{ partial "render-list" .}}
-      {{ partial "paginator" . }}
-  </div>
-</main>
-
+<h1>{{ .Title }}</h1>
+<div class="bk-list">
+  {{ partial "render-list" . }}
+  {{ partial "paginator" . }}
+</div>
 {{ end }}

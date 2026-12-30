@@ -1,6 +1,4 @@
-<div class="footer ">
-  <div>
-      <p> {{$.Site.Params.copyright}} </p>
-      <p> <a href="/disclaimer"> Disclaimer </a> | <a href="/privacy-policy"> Privacy Policy </a></p>
-  </div>
-</div>
+<footer class="footer">
+  <p>&copy; {{ now.Year }} {{ .Site.Params.author }}</p>
+  <p><a href="/disclaimer/">Disclaimer</a> | <a href="/privacy-policy/">Privacy Policy</a></p>
+</footer>
