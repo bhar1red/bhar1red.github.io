@@ -11,7 +11,7 @@ draft: false
 
 Hi! I am Bargav. I have been building software for more than 14 years, most of it for the web.
 
-I started out deep in the code, as a full-stack developer. Over the years, the job grew into leading engineering teams, setting technical direction and roadmaps, and translating between the business and the engineers. I enjoy both sides of it, and I still stay close enough to the architecture to ask the right questions.
+I started out deep in the code, as a full-stack developer. Over the years, the job grew into leading engineering teams, setting technical direction and roadmaps, and translating between the business and the engineers. I enjoy both sides of it, and I still like staying close to the code.
 
 I am also a student again. I am doing my Executive MBA at Columbia Business School, Class of 2028.
 
