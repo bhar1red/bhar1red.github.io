@@ -1,7 +1,7 @@
 <div class="bk-cover">
   <div class="bk-description">
     <h1 id="title">{{ .Title }}</h1>
-    <p> {{ if .Params.description }} {{ .Params.description }}
+    <p> {{ if .Description }} {{ .Description }}
       {{else}}
       {{ .Summary | truncate 200 }}
       {{ end }} </p>    {{partial "list-categories" .}} <br/>

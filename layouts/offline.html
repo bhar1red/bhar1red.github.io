@@ -1,25 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-
-{{ partial "head" . }}
-
-<body>
-
-{{ partialCached "navigation" . }}
-
-{{ partial "header" . }}
-<div class="bk-maincontent">
-
-<main>
-  <div>
-    <h1> 200 </h1>
-    <p> Looks like you do not have an active internet connection. Please try again later.  </p>
-  </div>
-</main>
-</div>
-
-{{ partialCached "footer" .}}
-
-{{ partial "scripts" .}}
-</body>
-</html>
+{{ define "main" }}
+<h1>You are offline</h1>
+<p>Looks like you do not have an active internet connection. Please try again later.</p>
+{{ end }}

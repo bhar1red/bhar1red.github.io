@@ -1,4 +1,4 @@
-<div class="bk-prevnext-nav">
+<nav class="bk-prevnext-nav" aria-label="Previous and next">
   <div>
     {{ with .PrevInSection }}
       <a class="previous" href="{{.Permalink}}"> {{if ne .Type "notes"}} {{if ne .Type "interactions"}} &#8810; {{.Title}} {{ else }} &#8810; previous {{end}}{{ else }} &#8810; previous  {{end}} </a>
@@ -9,4 +9,4 @@
       <a class="next" href="{{.Permalink}}"> {{if ne .Type "notes"}} {{if ne .Type "interactions"}} {{.Title}} &#8811; {{ else }} next &#8811; {{end}} {{else}} next &#8811; {{end}} </a>
     {{ end }}
   </div>
-</div>
+</nav>

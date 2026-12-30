@@ -1,10 +1,9 @@
-<div class="main-nav-bg">
-  <div class="site-title"><a href="/">Bargav Kondapu </a></div>
-  <nav class="main-nav">
-    {{ with .Site.Menus.main }}
-      {{ range sort . "Weight" "desc" }}
-        <a href="{{ .URL }}" class="{{ if or ($.IsMenuCurrent "main" .) ($.IsMenuCurrent "section" .) }}active{{ end }}">{{ .Name }}</a>
-      {{ end }}
+{{- $current := .RelPermalink -}}
+<header class="main-nav-bg">
+  <div class="site-title"><a href="/">Bargav Kondapu</a></div>
+  <nav class="main-nav" aria-label="Main">
+    {{ range sort .Site.Menus.main "Weight" "desc" }}
+      <a href="{{ .URL }}"{{ if eq $current .URL }} aria-current="page"{{ else if hasPrefix $current .URL }} aria-current="true"{{ end }}>{{ .Name }}</a>
     {{ end }}
   </nav>
-</div>
+</header>

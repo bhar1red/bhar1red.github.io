@@ -1,0 +1,7 @@
+{{- $date := .Date.Format "Jan 2, 2006" -}}
+<div class="bk-entry-meta">
+  <span class="bk-meta"> <i class="fa fa-tag" aria-hidden="true"></i> {{ .Type | humanize | singularize }} &middot; </span>
+  <span class="bk-meta"> <i class="fa fa-calendar" aria-hidden="true"></i> {{ $date }} &middot; </span>
+  <span class="bk-meta"> <a href="{{ .Permalink }}" aria-label="Permalink: {{ .Title }}, {{ $date }}"> <i class="fa fa-chain" aria-hidden="true"></i> Permalink </a> &middot; </span>
+  <span class="bk-meta"> {{ .ReadingTime }}min read </span>
+</div>

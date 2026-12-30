@@ -10,34 +10,33 @@ PygmentsStyle = "monokai"
 unsafe = true
 
 [params]
-  description = "Hi! I am Bargav. I develop websites and help organizations establish their digital presence. I like sharing knowledge and inspirations, and having deep conversations with people."
+  description = "Bargav Kondapu leads engineering teams that build web platforms and AI-powered search. Executive MBA candidate at Columbia Business School. Writing about technology, leadership and mythology."
+  home_title = "Bargav Kondapu | Engineering Manager, Web Platforms and AI"
   site_image = "https://bargavkondapu.com/images/bargavkondapu-cover.jpg"
   default_image = "/images/laptop-journal.jpeg"
   default_image_alt = "Bargav Kondapu"
 
   author = "Bargav Kondapu"
-  author_description = "Hi! I am Bargav. I develop websites and help organizations establish their digital presence. I like sharing knowledge and inspirations, and having deep conversations with people."
   author_image="/images/bk-profile-sm.jpeg"
-  copyright = "© 2025 Bargav Kondapu"
 
   no_title_pages=["notes","interactions"]
 
   [[menu.main]]
     name = "About"
-    url = "/about"
+    url = "/about/"
     weight = 100
 
   [[menu.main]]
     name = "Notes"
-    url = "/notes"
+    url = "/notes/"
     weight = 99
 
   [[menu.main]]
     name = "Posts"
-    url = "/posts"
+    url = "/posts/"
     weight = 97
 
   [[menu.main]]
     name = "Projects"
-    url = "/projects"
+    url = "/projects/"
     weight = 96

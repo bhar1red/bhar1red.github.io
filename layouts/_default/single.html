@@ -1,24 +1,16 @@
 {{ define "main" }}
-
- <section id="main">
-   {{ if ne .Type "page"}}
-   <span class="bk-meta"> {{ .Type | humanize | singularize }}  &middot; </span>
-   <span class="bk-meta"> {{ .Date.Format "Jan 2, 2006" }} &middot; </span>
-   <span class="bk-meta"> {{ .ReadingTime }}min read </span>
-   {{ end }}
-   <div>
-        <article id="content">
-           {{ .Content }}
-        </article>
-  </div>
- </section>
-<!-- <br/> <br/> -->
-
-  {{ if ne .Type "page"}}
-     {{partial "social-share" .}}
-   <hr>
-   {{ partial "prevnext" . }}
+{{ if ne .Type "page" }}
+  {{ if in (slice "notes" "interactions") .Type }}
+  <h1 class="bk-visually-hidden">{{ .Title }}, {{ .Date.Format "Jan 2, 2006" }}</h1>
   {{ end }}
-
-
+  <p class="bk-meta">{{ .Type | humanize | singularize }} &middot; {{ .Date.Format "Jan 2, 2006" }} &middot; {{ .ReadingTime }}min read</p>
+{{ end }}
+<article id="content">
+  {{ .Content }}
+</article>
+{{ if ne .Type "page" }}
+  {{ partial "social-share" . }}
+  <hr>
+  {{ partial "prevnext" . }}
+{{ end }}
 {{ end }}

@@ -1,10 +1,7 @@
 {{ define "main" }}
-<main>
-  <a href="{{ .Permalink }}"> <h2> {{.Page.Title}} </h2> </a>
-  Tags: {{ partial "list-all-tags" .}} <br/>
-  Categories: {{ partial "list-all-categories" .}}
-  <hr>
-  {{ partial "post-list" .}}
-  {{ partial "paginator" . }}
-</main>
+<h1>{{ .Title }}</h1>
+Tags: {{ partial "list-all-tags" . }}
+Categories: {{ partial "list-all-categories" . }}
+{{ partial "post-list" . }}
+{{ partial "paginator" . }}
 {{ end }}

@@ -1,4 +1,5 @@
-
-<div class="bk-pagination">
+{{ if gt .Paginator.TotalPages 1 }}
+<nav class="bk-pagination" aria-label="Pagination">
 {{ template "_internal/pagination.html" . }}
-</div>
+</nav>
+{{ end }}

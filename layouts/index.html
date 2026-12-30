@@ -1,29 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-
-{{ partial "head" . }}
-
-<body>
-  <link rel="manifest" href="/manifest.json">
-
-{{ partialCached "navigation" . }}
-
-{{ partial "header" . }}
-<div class="bk-maincontent">
-
-<main>
-  <div class="bk-list">
-      {{ partial "render-list" .}}
-      {{ partial "paginator" . }}
-  </div>
-</main>
+{{ define "main" }}
+<h1>Latest</h1>
+<div class="bk-list">
+  {{ partial "render-list" . }}
+  {{ partial "paginator" . }}
 </div>
-
-{{ partialCached "footer" .}}
-
-{{ partial "scripts" .}}
-
-{{ partial "service-worker" .}}
-
-</body>
-</html>
+{{ end }}

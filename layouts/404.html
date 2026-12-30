@@ -1,27 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-
-{{ partial "head" . }}
-
-<body>
-
-{{ partialCached "navigation" . }}
-
-{{ partial "header" . }}
-<div class="bk-maincontent">
-
-<main>
-  <div>
-    <h1> 404 </h1>
-    <p> Could not find the page you are looking for. Please try again later. </p>
-  </div>
-</main>
-</div>
-
-{{ partialCached "footer" .}}
-
-{{ partial "scripts" .}}
-
-{{ partial "service-worker" .}}
-</body>
-</html>
+{{ define "main" }}
+<h1>Page not found</h1>
+<p>Could not find the page you are looking for. You can go to the <a href="/">homepage</a> or browse all <a href="/posts/">posts</a>.</p>
+{{ end }}
