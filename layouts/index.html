@@ -1,7 +1,19 @@
 {{ define "main" }}
-<h1>Latest</h1>
+{{ $entries := where .Site.RegularPages "Type" "in" (slice "posts" "projects" "notes" "interactions") }}
+{{ $paginator := .Paginate $entries 8 }}
+
+{{ if eq $paginator.PageNumber 1 }}
+  {{ partial "home-intro" . }}
+  <h2 id="latest">Latest</h2>
+{{ else }}
+  <h1>Latest</h1>
+  <p class="bk-meta">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</p>
+{{ end }}
+
 <div class="bk-list">
-  {{ partial "render-list" . }}
+  {{ range $paginator.Pages }}
+    {{ partial "preview" (dict "page" . "level" (cond (eq $paginator.PageNumber 1) 3 2)) }}
+  {{ end }}
   {{ partial "paginator" . }}
 </div>
 {{ end }}

@@ -1,0 +1,11 @@
+{{- /* A short preview of one entry. Expects a dict: "page" and heading "level". */ -}}
+{{- $page := .page -}}
+{{- $untitled := in (slice "notes" "interactions") $page.Type -}}
+{{- $text := $page.Description | default $page.Summary | plainify | htmlUnescape | strings.TrimSpace -}}
+<article class="bk-note-card">
+  {{ if not $untitled }}
+    {{ printf "<h%d>" .level | safeHTML }}<a href="{{ $page.Permalink }}">{{ $page.Title }}</a>{{ printf "</h%d>" .level | safeHTML }}
+  {{ end }}
+  {{ with $text }}<p>{{ . | truncate 240 }}</p>{{ end }}
+  {{ partial "entry-meta" $page }}
+</article>

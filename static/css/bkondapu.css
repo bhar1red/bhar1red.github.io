@@ -130,6 +130,7 @@ hr {
 /* Links in running text need more than color to stand out */
 #content a,
 .bk-note-content a,
+.bk-intro a,
 .bk-entry-meta a,
 .footer a {
   color: var(--color-accent);
@@ -138,6 +139,7 @@ hr {
 }
 #content a:hover,
 .bk-note-content a:hover,
+.bk-intro a:hover,
 .bk-entry-meta a:hover,
 .footer a:hover {
   color: var(--color-accent-dark);
@@ -659,6 +661,41 @@ blockquote p {
   color: #fff;
 }
 
+/* --- Homepage introduction --- */
+.bk-intro {
+  display: flex;
+  gap: 2em;
+  align-items: flex-start;
+  margin-bottom: var(--space-section);
+}
+.bk-maincontent .bk-intro-photo {
+  flex: none;
+  width: 120px;
+  height: 120px;
+  margin: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.bk-intro h1 {
+  margin-top: 0;
+  font-size: var(--font-size-h2);
+}
+.bk-intro p {
+  margin: 0.8em 0;
+}
+.bk-intro .bk-intro-lead {
+  font-size: 1.15em;
+  line-height: 1.55;
+}
+.bk-intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.5em;
+  margin: 1.2em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
 /* --- Lists of entries --- */
 .bk-note-card {
   padding: 1.75em 0;
@@ -687,4 +724,11 @@ blockquote p {
   height: 200px;
   margin: 0 0 1em;
   object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .bk-intro {
+    flex-direction: column;
+    gap: 1.2em;
+  }
 }
