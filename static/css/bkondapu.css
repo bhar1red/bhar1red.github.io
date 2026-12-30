@@ -652,6 +652,11 @@ blockquote p {
   }
 }
 
+/* Tell screen readers that a link opens in a new tab, with nothing shown on screen */
+a[target="_blank"]::after {
+  content: "" / " (opens in a new tab)";
+}
+
 /* --- Current page in the main nav --- */
 .main-nav a[aria-current],
 .main-nav a:hover {
