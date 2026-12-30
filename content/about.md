@@ -11,11 +11,11 @@ draft: false
 
 Hi! I am Bargav. I have been building software for more than 14 years, most of it for the web.
 
-Somewhere along the way, the job changed. I used to write Drupal modules. Then I was leading the people who write them, planning the roadmaps, and translating between the business and the engineers. I enjoy both sides of it, and I still like to know what is going on in the code.
+I started out deep in the code, as a full-stack developer. Over the years, the job grew into leading engineering teams, setting technical direction and roadmaps, and translating between the business and the engineers. I enjoy both sides of it, and I still stay close enough to the architecture to ask the right questions.
 
 I am also a student again. I am doing my Executive MBA at Columbia Business School, Class of 2028.
 
-[Work](#work) | [Experience](#experience) | [How I work](#how-i-work) | [Outside work](#outside-work) | [Contact](#contact)
+[Work](#work) | [Experience](#experience) | [Outside work](#outside-work) | [Contact](#contact)
 
 ![Bargav Kondapu smiling, hands open, on a covered footbridge](/images/bk-profile-1440.jpg)
 
@@ -70,14 +70,6 @@ I was a full-stack developer at Publicis Sapient, Veracode, Karsun Solutions, Sa
 - B.Tech Information Technology, GITAM University, Vizag, 2008 – 2012
 
 For everything else, here is [my resume (PDF)](/files/BargavKondapu_Resume.pdf).
-
-## How I work
-
-I ask "why" a lot. If nobody can tell me what problem we are solving, I would rather find that out before we write the code than after.
-
-I think of AI as [a team of brilliant juniors](/posts/my-thoughts-on-ai-assisted-coding/). They are fast, they are eager, and sometimes one of them shows up drunk. So we give them context, review what they write, and test it. The same goes for mentoring people, minus the drunk part.
-
-I have also learned to be careful with comfort. I once let myself [get too comfortable](/posts/why-i-am-writing-again/), and it took a layoff to give me my curiosity back. I would like to hold on to it this time.
 
 ## Outside work
 

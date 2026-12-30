@@ -12,7 +12,7 @@ unsafe = true
 [params]
   description = "Bargav Kondapu leads engineering teams that build web platforms and AI-powered search. Executive MBA candidate at Columbia Business School. Writing about technology, leadership and mythology."
   home_title = "Bargav Kondapu | Engineering Manager, Web Platforms and AI"
-  intro_lead = "I started out writing Drupal modules. These days I lead the teams that build web platforms, and I still like to know what is going on in the code."
+  intro_lead = "I started out deep in the code. These days I lead the teams that build large-scale web platforms, and I still stay close enough to the architecture to ask the right questions."
   intro_body = "Most recently, I led web platforms at United Way Worldwide. Before that, I spent almost five years at Fannie Mae. I am also a student again, doing my Executive MBA at Columbia Business School. This little corner of the internet is where I think out loud about technology, leadership, mythology, and conversations with strangers."
   site_image = "https://bargavkondapu.com/images/bargavkondapu-cover.jpg"
   default_image = "/images/laptop-journal.jpeg"
